@@ -15,7 +15,9 @@ published_at: 2024-01-29T09:20:18Z
 assets: []
 tarball_url: https://api.github.com/repos/jatinbamel9696/test-git/tarball/v1.2.6
 zipball_url: https://api.github.com/repos/jatinbamel9696/test-git/zipball/v1.2.6
-body: **Full Changelog**: https://github.com/jatinbamel9696/test-git/compare/v1.2.5...v1.2.6
+body: 
+![AHTQ1989](https://github.com/jatinbamel9696/test-git/assets/45420350/c42edbcb-30cd-49ca-9ce0-44d702088a66)
+**Full Changelog**: https://github.com/jatinbamel9696/test-git/compare/v1.2.5...v1.2.6
 
 ### this is first line 
 **this is bold line**
